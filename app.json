@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "Canlı TV İzle",
+    "slug": "canli-tv",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/tv_logo.png",
+    "scheme": "canlitv",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.canlitv"
+    },
+    "android": {
+      "softwareKeyboardLayoutMode": "pan",
+      "intentFilters": [
+        {
+          "action": "MAIN",
+          "category": [
+            "LEANBACK_LAUNCHER",
+            "LAUNCHER"
+          ]
+        }
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/tv_logo.png",
+        "backgroundImage": "./assets/tv_logo.png",
+        "monochromeImage": "./assets/tv_logo.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.canlitv"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/tv_logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/tv_logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
